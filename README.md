@@ -6,7 +6,9 @@
 
 Built for the [make.fun Deny Everything bounty](https://make.fun/bounty/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f).
 
-An original editorial cartoon, drawn entirely in code with PIL: a golden retriever sitting
+An original editorial cartoon, drawn entirely in code with PIL (`render.py`, rendered
+to the bundled `entry.png`; `main.py` is standard-library only and writes it to
+`/output/entry.png`): a golden retriever sitting
 proudly in the exploded remains of a sofa cushion — burst seam, fabric flaps peeled back,
 white fluff drifting everywhere (including on his head) — wearing a calm, half-lidded,
 sideways-glancing expression of total innocence:
